@@ -3,7 +3,16 @@ name = "rs-jptxt2tokens"
 version = "0.1.0"
 edition = "2024"
 
+description = "Simple wrapper to convert the jp txt to tokens."
+license = "Apache-2.0"
+repository = "https://github.com/takanoriyanagitani/rs-jptxt2tokens"
+homepage = "https://github.com/takanoriyanagitani/rs-jptxt2tokens"
+documentation = "https://docs.rs/rs-jptxt2tokens/latest"
+keywords = ["japanese", "tokenizer", "nlp", "wrapper", "cli"]
+
 exclude = [
+	"rs-jptxt2tokens.wasm",
+	"opt.wasm",
 ]
 
 [lints.rust]
